@@ -1,0 +1,22 @@
+# Dataset: download separately from Kaggle (150 MB); never commit it.
+creditcard.csv
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Generated logs (models, reports and figures are kept for the demo)
+artifacts/logs/
+
+# Local development and archive files
+.agents/
+.claude/
+*.zip

@@ -1,0 +1,8 @@
+{
+  "false_negatives": 20,
+  "false_positives": 13,
+  "missed_fraud_amount_sum": 3788.7999999999997,
+  "false_alarm_amount_sum": 26951.56,
+  "avg_amount_missed_fraud": 189.44,
+  "avg_amount_caught_fraud": 146.3668
+}

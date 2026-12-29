@@ -1,0 +1,94 @@
+# FraudShield AI — premium dark FinTech theme
+# Locked dark appearance: deep navy / charcoal surfaces with cyan, electric
+# blue and subtle violet accents.
+
+[theme]
+base = "dark"
+primaryColor = "#2563EB"
+backgroundColor = "#070B14"
+secondaryBackgroundColor = "#0D1526"
+textColor = "#E7EEFB"
+linkColor = "#38BDF8"
+borderColor = "#1E2B44"
+codeBackgroundColor = "#0B1324"
+codeTextColor = "#CBD5E1"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "12px"
+buttonRadius = "10px"
+
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["30px", "24px", "19px", "16px", "14px", "13px"]
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+metricValueFontSize = "2.1rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+redColor = "#FB7185"
+orangeColor = "#FB923C"
+yellowColor = "#FBBF24"
+greenColor = "#34D399"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+
+chartCategoricalColors = [
+    "#38BDF8",
+    "#A78BFA",
+    "#34D399",
+    "#FB7185",
+    "#FBBF24",
+    "#60A5FA",
+    "#F472B6",
+    "#2DD4BF",
+]
+
+chartSequentialColors = [
+    "#082F49",
+    "#0C4A6E",
+    "#075985",
+    "#0369A1",
+    "#0284C7",
+    "#0EA5E9",
+    "#38BDF8",
+    "#7DD3FC",
+    "#BAE6FD",
+    "#E0F2FE",
+]
+
+chartDivergingColors = [
+    "#7F1D1D",
+    "#B91C1C",
+    "#EF4444",
+    "#FB7185",
+    "#FDA4AF",
+    "#99F6E4",
+    "#5EEAD4",
+    "#2DD4BF",
+    "#0D9488",
+    "#115E59",
+]
+
+dataframeBorderColor = "#1E2B44"
+dataframeHeaderBackgroundColor = "#0F1A2E"
+dataframeHeaderTextColor = "#E7EEFB"
+
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+[theme.sidebar]
+backgroundColor = "#060A12"
+secondaryBackgroundColor = "#0D1526"
+codeBackgroundColor = "#0B1324"
+codeTextColor = "#CBD5E1"
+textColor = "#E7EEFB"
+borderColor = "#18243B"
+primaryColor = "#2563EB"
+linkColor = "#38BDF8"
+paddingTop = "1rem"
+paddingBottom = "1.25rem"

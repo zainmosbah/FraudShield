@@ -1,0 +1,7 @@
+{
+  "amount_mannwhitney_u": 61833399.0,
+  "amount_mannwhitney_p_value": 8.578472310840218e-06,
+  "amount_significant_difference_at_0.05": true,
+  "fraud_amount_mean": 122.21132113821139,
+  "legit_amount_mean": 88.29102242231328
+}

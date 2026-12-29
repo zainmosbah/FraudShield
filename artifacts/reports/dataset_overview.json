@@ -1,0 +1,27 @@
+{
+  "dataset": {
+    "rows": 284807,
+    "columns": 31,
+    "missing_values": 0,
+    "duplicate_rows": 1081,
+    "legitimate": 284315,
+    "fraud": 492,
+    "fraud_rate_%": 0.1727,
+    "imbalance_ratio": 577.88,
+    "amount_mean": 88.35,
+    "amount_median": 22.0,
+    "amount_max": 25691.16,
+    "amount_skew": 16.978,
+    "amount_kurtosis": 845.093,
+    "time_span_hours": 48.0,
+    "time_span_days": 2.0,
+    "amount_mean_legitimate": 88.29,
+    "amount_median_legitimate": 22.0,
+    "amount_sum_legitimate": 25102462.04,
+    "amount_mean_fraud": 122.21,
+    "amount_median_fraud": 9.25,
+    "amount_sum_fraud": 60127.97
+  },
+  "is_real_dataset": true,
+  "source": "Kaggle mlg-ulb/creditcardfraud"
+}

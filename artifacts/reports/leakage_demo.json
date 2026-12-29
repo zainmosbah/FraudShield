@@ -1,0 +1,36 @@
+{
+  "wrong_smote_before_split": {
+    "threshold": 0.5,
+    "accuracy": 0.9996028302025566,
+    "balanced_accuracy": 0.9991262149944171,
+    "precision": 0.9992050172246268,
+    "recall": 0.9984112974404237,
+    "specificity": 0.9998411325484104,
+    "f1": 0.9988079996468147,
+    "pr_auc": 0.9998697748601446,
+    "roc_auc": 0.999985856636996,
+    "mcc": 0.9985698309301382,
+    "TN": 56642,
+    "FP": 9,
+    "FN": 18,
+    "TP": 11312,
+    "false_positive_rate": 0.00015886745158955713,
+    "false_negative_rate": 0.001588702559576346,
+    "total_cost": 189.0,
+    "cost_fn": 10.0,
+    "cost_fp": 1.0,
+    "test_fraud_rate": 0.16666421500125034,
+    "test_rows": 67981,
+    "test_fraud_rate_%": 16.666421500125033
+  },
+  "correct_pipeline": {
+    "approach": "CORRECT: split first, SMOTE inside training folds",
+    "test_fraud_rate_%": 0.16741268107003138,
+    "accuracy": 0.9994184612131252,
+    "precision": 0.8522727272727273,
+    "recall": 0.7894736842105263,
+    "f1": 0.819672131147541,
+    "pr_auc": 0.820615485818164,
+    "roc_auc": 0.9771293116022479
+  }
+}

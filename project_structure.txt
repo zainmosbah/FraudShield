@@ -1,0 +1,99 @@
+.
+├── .DS_Store
+├── .gitignore
+├── app.py
+├── artifacts
+│   ├── figures
+│   │   ├── 01_class_distribution.png
+│   │   ├── 02_amount_distribution.png
+│   │   ├── 03_time_analysis.png
+│   │   ├── 04_hourly_fraud_rate.png
+│   │   ├── 05_correlation_heatmap.png
+│   │   ├── 06_model_comparison.png
+│   │   ├── 07_roc_curves.png
+│   │   ├── 08_pr_curves.png
+│   │   ├── 09_confusion_matrices.png
+│   │   ├── 10_score_distribution.png
+│   │   ├── 11_calibration_curve.png
+│   │   ├── 12_threshold_cost.png
+│   │   ├── 13_cost_scenarios.png
+│   │   ├── 14_accuracy_trap.png
+│   │   ├── 15_time_vs_random.png
+│   │   ├── 16_error_analysis.png
+│   │   ├── 17_permutation_importance.png
+│   │   ├── 18_feature_importance.png
+│   │   ├── 19_shap_summary.png
+│   │   ├── 20_shap_bar.png
+│   │   ├── 21_shap_waterfall_caught_fraud.png
+│   │   ├── 21_shap_waterfall_missed_fraud.png
+│   │   └── 22_leakage_demo.png
+│   ├── logs
+│   │   └── pipeline.log
+│   ├── models
+│   │   └── fraud_model.joblib
+│   ├── reports
+│   │   ├── best_hyperparameters.csv
+│   │   ├── best_validation_predictions.csv
+│   │   ├── cost_scenarios_test.csv
+│   │   ├── cost_scenarios_validation.csv
+│   │   ├── cross_validation_results.csv
+│   │   ├── dataset_overview.json
+│   │   ├── error_analysis.json
+│   │   ├── feature_importance.csv
+│   │   ├── final_model_metrics.csv
+│   │   ├── final_test_predictions.csv
+│   │   ├── leakage_demo.csv
+│   │   ├── leakage_demo.json
+│   │   ├── model_selection.csv
+│   │   ├── permutation_importance.csv
+│   │   ├── pipeline_report.md
+│   │   ├── results.json
+│   │   ├── scaler_statistics.csv
+│   │   ├── shap_importance.csv
+│   │   ├── split_summary.csv
+│   │   ├── statistical_tests.json
+│   │   ├── strategy_paired_tests.csv
+│   │   ├── test_metrics_threshold_0.5.csv
+│   │   ├── test_metrics.csv
+│   │   ├── test_predictions_with_errors.csv
+│   │   ├── threshold_analysis.csv
+│   │   ├── time_based_comparison.csv
+│   │   ├── time_threshold_analysis.csv
+│   │   └── validation_metrics.csv
+│   └── samples
+│       ├── sample_transactions.csv
+│       └── test_sample.csv
+├── creditcard.csv
+├── FINAL_REPORT.md
+├── Fraud_Detection_Complete_Guide_AR.docx
+├── fraud_detection_project.py
+├── project_structure.txt
+├── README.md
+├── requirements.txt
+├── run_pipeline.py
+├── scripts
+│   └── live_demo_check.py
+├── src
+│   ├── __init__.py
+│   ├── config.py
+│   ├── data.py
+│   ├── evaluation.py
+│   ├── explainability.py
+│   ├── imbalance.py
+│   ├── leakage_demo.py
+│   ├── models.py
+│   ├── predict.py
+│   ├── preprocessing.py
+│   └── train.py
+└── tests
+    ├── conftest.py
+    ├── test_app.py
+    ├── test_consistency.py
+    ├── test_data.py
+    ├── test_evaluation.py
+    ├── test_leakage_demo.py
+    ├── test_models.py
+    ├── test_predict.py
+    └── test_preprocessing.py
+
+10 directories, 87 files

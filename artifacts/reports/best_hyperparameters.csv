@@ -1,0 +1,11 @@
+model_key,params
+lr_baseline,"{""classifier__solver"": ""liblinear"", ""classifier__C"": 0.1}"
+lr_class_weight,"{""classifier__solver"": ""liblinear"", ""classifier__C"": 3.0}"
+lr_undersample,"{""classifier__solver"": ""lbfgs"", ""classifier__C"": 10.0}"
+lr_smote,"{""classifier__solver"": ""lbfgs"", ""classifier__C"": 10.0}"
+rf_class_weight,"{""classifier__n_estimators"": 300, ""classifier__min_samples_leaf"": 5, ""classifier__max_features"": ""log2"", ""classifier__max_depth"": null}"
+rf_undersample,"{""classifier__n_estimators"": 300, ""classifier__min_samples_leaf"": 1, ""classifier__max_features"": 0.5, ""classifier__max_depth"": 20}"
+rf_smote,"{""classifier__n_estimators"": 300, ""classifier__min_samples_leaf"": 10, ""classifier__max_features"": ""sqrt"", ""classifier__max_depth"": 20}"
+xgb_class_weight,"{""classifier__subsample"": 0.9, ""classifier__reg_lambda"": 5.0, ""classifier__n_estimators"": 500, ""classifier__min_child_weight"": 5, ""classifier__max_depth"": 7, ""classifier__learning_rate"": 0.1, ""classifier__colsample_bytree"": 0.9}"
+lgb_class_weight,"{""classifier__subsample"": 0.8, ""classifier__reg_lambda"": 5.0, ""classifier__num_leaves"": 63, ""classifier__n_estimators"": 500, ""classifier__min_child_samples"": 50, ""classifier__max_depth"": 8, ""classifier__learning_rate"": 0.1, ""classifier__colsample_bytree"": 0.7}"
+mlp_smote,"{""classifier__learning_rate_init"": 0.001, ""classifier__hidden_layer_sizes"": [32], ""classifier__alpha"": 0.01}"

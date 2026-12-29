@@ -1,0 +1,2 @@
+threshold,accuracy,balanced_accuracy,precision,recall,specificity,f1,pr_auc,roc_auc,mcc,TN,FP,FN,TP,false_positive_rate,false_negative_rate,total_cost,cost_fn,cost_fp,model_key,model,strategy,trained_on
+0.2,0.9994184612131252,0.8946221045013374,0.8522727272727273,0.7894736842105263,0.9997705247921485,0.819672131147541,0.820615485818164,0.9771293116022479,0.8199833626982621,56638,13,20,75,0.0002294752078515825,0.21052631578947367,213.0,10.0,1.0,xgb_class_weight,XGBoost + class weights,class_weight,train+validation
